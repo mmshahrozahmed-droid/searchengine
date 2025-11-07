@@ -1,0 +1,2 @@
+Efficient search algorithms are key in data management systems.
+Performance depends on algorithm design and optimization.

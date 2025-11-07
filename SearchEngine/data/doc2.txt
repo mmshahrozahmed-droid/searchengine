@@ -1,0 +1,2 @@
+The trie data structure helps in fast searching and prefix matching.
+Search engines use tries for autocomplete functionality.

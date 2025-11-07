@@ -1,0 +1,2 @@
+C++ is a powerful language for system programming.
+Data structures like trie, map, and heap improve performance.
